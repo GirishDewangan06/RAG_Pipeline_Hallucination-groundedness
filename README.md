@@ -1,10 +1,10 @@
-# Explainable RAG Pipeline for Hallucination & Groundedness Evaluation
+#  RAG Pipeline for Hallucination & Groundedness Evaluation
 
 ## RAG Pipeline Details
 
 ### Pipeline Description
 
-Explainable RAG Pipeline is an evaluation-focused Retrieval-Augmented Generation (RAG) system designed to detect hallucination, measure groundedness score, analyze semantic similarity, and explain token-level influence in LLM-generated responses using SHAP and LIME.
+RAG Pipeline is an evaluation-focused Retrieval-Augmented Generation (RAG) system designed to detect hallucination, measure groundedness score
 
 The pipeline combines LangChain, Gemini, ChromaDB, and embedding-based semantic evaluation techniques to improve the reliability, transparency, and interpretability of AI-generated answers.
 
@@ -14,18 +14,13 @@ The pipeline combines LangChain, Gemini, ChromaDB, and embedding-based semantic 
 GIRISH KUMAR DEWANGAN
 
 ### Pipeline type:
-Explainable Retrieval-Augmented Generation (RAG) Evaluation Pipeline
+Evaluation Pipeline
 
 ### Language(s):
-Python, Natural Language Processing
-
+Python
 ### Used for:
 - Hallucination Detection
 - Groundedness Evaluation
-- Semantic Similarity Analysis
-- Retrieval Relevance Validation
-- Explainable AI for LLM Outputs
-- Token Influence Analysis
 - AI Reliability Testing
 
 ---
@@ -44,9 +39,6 @@ Python, Natural Language Processing
 - RAG response evaluation
 - Hallucination detection
 - Groundedness scoring
-- Semantic similarity analysis
-- Retrieval quality validation
-- Explainable AI analysis
 - Token importance evaluation
 
 ---
@@ -55,7 +47,6 @@ Python, Natural Language Processing
 
 - Enterprise AI evaluation systems
 - Internal model testing workflows
-- Explainable AI platforms
 - AI reliability benchmarking
 - LLM observability systems
 - Research-oriented GenAI systems
@@ -66,9 +57,7 @@ Python, Natural Language Processing
 # Bias, Risks, and Limitations
 
 - Similarity scores depend on embedding quality
-- Hallucination scores are semantic approximations
 - Retrieval quality affects evaluation accuracy
-- LIME/SHAP explanations may vary across prompts
 - Output depends heavily on retrieved context
 - Groundedness does not guarantee factual correctness
 
@@ -84,16 +73,6 @@ Python, Natural Language Processing
 
 ---
 
-# Explainability Framework
-
-The pipeline evaluates:
-- Generated Answer
-- Retrieved Context
-- Ground Truth
-
-using semantic similarity and explainability techniques.
-
----
 
 # Core Evaluation Function
 
@@ -197,8 +176,7 @@ These visualizations help interpret:
 ## Architecture
 
 - Retrieval-Augmented Generation (RAG)
-- Explainable AI Evaluation System
-- Embedding-based Semantic Similarity Framework
+- Hallucination and groudedness score generation
 
 ---
 
@@ -215,8 +193,6 @@ These visualizations help interpret:
 - Gemini 2.0 Flash
 - ChromaDB
 - Sentence Transformers
-- SHAP
-- LIME
 - PyTorch
 - Python
 
@@ -253,8 +229,6 @@ GIRISH KUMAR DEWANGAN
 
 - LangChain
 - ChromaDB
-- SHAP
-- LIME
 - PyTorch
 - Sentence Transformers
 - Gemini API
